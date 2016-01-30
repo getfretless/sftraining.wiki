@@ -1,12 +1,13 @@
-# Mutant Roster
+# First Steps
 
-The exalted leaders in the corner offices of ACME, Inc. are looking for the next big thing. They've heard that kids these days love superheroes and electronic dance music. That latter scares them, but superheroes sound non-threatening.
+In this unit, we'll do the following:
+* Create a "hello world" style Ruby script
+* Make a script executable
 
-Extensive market research into the superhero craze has led them to fixate on one word: _Mutant_.
-
-They don't know what to do with that, but they've told us we should build a system that allows "kids today" (they keep using that phrase) to compile a roster of mutants.
-
-Graphical user interfaces scare ACME's leaders, so we've been asked to write an interactive command-line program for building mutant rosters. We strongly suspect this is busywork to get us to learn Ruby.
+We'll learn about the following concepts or tools:
+* Ruby interpreter
+* Shebang interpreter directives
+* UNIX: `chmod`
 
 ## Creating an executable Ruby script
 
@@ -41,18 +42,30 @@ $ ruby roster.rb
 
 That's too much typing! Let's make the script directly executable.
 
-If you've ever looked at UNIX shell scripts, you may have noticed that they start with a line that begins `#!`. That line tells the shell where to find the interpreter for the script. We could include the direct path to `ruby`, but that would break if we ran the script on a machine where the Ruby interpreter were in a different location. Instead, we can use `env` to find the location for us. Update `roster.rb` with the so-called "shebang". It must be _the very first line_ in the file.
+### Making it executable
+
+If you've ever looked at UNIX shell scripts, you may have noticed that they start with a line that begins with the characters `#!`, commonly called a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)). That line tells the shell where to find the interpreter for the script.
+
+We could include the direct path to `ruby`, like so:
+
+```ruby
+#!/usr/bin/ruby
+```
+
+But hardcoding the path to the interpreter would break under several circumstances. It would cease to work if we ran the script on a machine where the Ruby interpreter were in a different location. If we use a tool to help us manage multiple versions of Ruby on the same machine, the hardcoded path would not be guaranteed to give us the correct Ruby version for our script.
+
+Instead, we can use `env` to find the interpreter's location for us. Add the shebang interpreter directive to the beginning of `roster.rb`. It must be _the very first line_ in the file.
 
 _roster.rb_
 ```ruby
 #!/usr/bin/env ruby
-puts 'Hello, mutants!'
+puts 'Hello, mutant collector!'
 
 ```
 
-That line means something if we use our shell (terminal) to execute it. Ruby treats the shebang as a comment, thanks to the `#` character.
+That line means something if we use our shell (terminal) to execute it. Ruby treats the directive as a comment, thanks to the `#` character.
 
-It's not executable yet though. Back in the terminal, have a look at the access permissions for `roster.rb` with the `ls -l` command:
+The script still isn't executable though. Back in the terminal, have a look at the access permissions for `roster.rb` with the `ls -l` command:
 
 ```shell
 $ ls -l roster.rb
@@ -84,16 +97,11 @@ UNIX will not look in the current directory for executables (unless that directo
 
 ```shell
 $ ./roster.rb
-Hello, mutants!
+Hello, mutant collector!
 ```
 
 > `.` can be used to refer to the current directory, much like `..` refers to the parent directory, and `~` refers to the current user's home directory.
 
-It's executable now, but it doesn't do much.
+It's executable now, but it doesn't do much. Still, this might be a good time to put it under source code management.
 
-## Gathering the vital statistics of a single mutant.
-
-We're starting small. Prompt the user for the following pieces of data regarding a single mutant:
-* Real name (_e.g._ Dave)
-* Mutant name (_e.g._ Terrificman)
-* Power (_e.g._ stopping time)
+### [[Next: Creating a Local Git Repository|MR03 Local Git Repo]]
