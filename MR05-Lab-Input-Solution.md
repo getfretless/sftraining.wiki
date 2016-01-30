@@ -41,6 +41,8 @@ puts 'Real name: '
 real_name = gets
 ```
 
+> Local variable names _must_ start with a lowercase letter. It is _conventional_ for variable names to be all lowercase, with underscores separating multiple words.
+
 ### Displaying the result
 
 Let's go ahead and add a line to prove we really did set the `real_name` to the user's input.
@@ -192,11 +194,13 @@ index d4f7211..a8a1fa1 100755
 +puts "#{mutant_name} (also known as #{real_name}) has an incredible power: #{power}."
 ```
 
-All we did this time around was add new lines to our script. We didn't change any existing lines. Looks good.
+All we did was add new lines to our script. We didn't change any existing lines. Looks ready to commit.
 
 ```shell
 $ git add .
 $ git commit -m "Prompt for a mutant's real name, mutant name, and power."
 ```
 
-[[Next: Making It Object-Oriented|MR06 Object Oriented]]
+We know Ruby is supposed to be object-oriented, but this script doesn't seem particularly object-oriented. What exactly is going on here anyway? Let's dig in and find out.
+
+### [[Next: Inspecting Our Application|MR06 Inspecting Our Application]]
