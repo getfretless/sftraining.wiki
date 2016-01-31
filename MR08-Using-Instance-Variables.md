@@ -185,3 +185,5 @@ puts app.mutant_data
 ```
 
 Our code is looking better, but there's a fairly obvious candidate for a new class.
+
+### [[Next: Creating the Mutant Class|MR09 Mutant Class]]
