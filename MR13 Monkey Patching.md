@@ -71,7 +71,7 @@ end
 
 We're not replacing the `String` class with a new one. We're _re-opening_ the one that already exists and making modifications to it. Magic!
 
-> Changing classes or modules at runtime in this manner is referred to as [_monkey patching_](https://en.wikipedia.org/wiki/Monkey_patch).
+Changing classes or modules at runtime in this manner is referred to as [_monkey patching_](https://en.wikipedia.org/wiki/Monkey_patch).
 
 We can even replace existing methods with our own implementations. Want to change `String#reverse` to behave like capitalize instead? You can!
 
