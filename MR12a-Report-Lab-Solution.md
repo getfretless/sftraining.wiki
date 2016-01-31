@@ -85,3 +85,7 @@ puts app.report
 ```
 
 Hot stuff!
+
+I know I said we could live with our `gsub`/`capitalize` repetition for now, but now is over, folks. Let's find a better solution.
+
+### [[Next: Monkey Patching|MR13 Monkey Patching]]
