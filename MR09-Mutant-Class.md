@@ -1,5 +1,15 @@
 # Creating the Mutant Class
 
+In this unit, we'll do the following:
+* Extract the concept of a mutant into a separate class
+
+We'll learn about the following concepts or tools:
+* Data hiding
+* `attr_accessor`
+* `Enumerable#map`
+* `Symbol#to_proc`
+
+
 We often create classes for the important nouns in our apps. _Mutant_ is the main noun we're dealing with here, and it seems prudent to extract it into its own class.
 
 To start, we'll include attribute accessors for real name, mutant name, and power.
@@ -127,3 +137,5 @@ puts app.mutant_descriptions
 ```
 
 We can improve this some more, but now is a good time to commit if you haven't done so in a while.
+
+### [[Next: Metaprogramming|MR10 Metaprogramming]]
