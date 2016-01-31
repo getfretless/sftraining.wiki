@@ -60,10 +60,10 @@ Now it behaves exactly as it did before:
 ```shell
 $ ./roster.rb
 Hello, mutant collector!
-Real name: Dave
+Real name: Emanuel
 Mutant name: Xondar
 Power: Invulnerability
-Xondar (also known as Dave) has an incredible power: Invulnerability.
+Xondar (also known as Emanuel) has an incredible power: Invulnerability.
 ```
 
 ## Why bother?

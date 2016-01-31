@@ -61,7 +61,7 @@ Notice I added `binding.pry` after assigning `real_name`. Let's run it!
 ```shell
 $ ./roster.rb
 Hello, mutant collector!
-Real name: Dave
+Real name: Claudette
 ```
 ```ruby
 From: /Users/dstrus/code/salesforce/later/roster/roster.rb @ line 8 :
@@ -85,7 +85,7 @@ The script executes until just after I enter a real name. Then it stops executio
 
 ```ruby
 [1] pry(main)> real_name
-=> "Dave"
+=> "Claudette"
 ```
 
 Sure enough! Let's also confirm that `mutant_name` is _not_ set.

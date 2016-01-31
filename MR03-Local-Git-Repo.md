@@ -124,4 +124,4 @@ nothing to commit, working directory clean
 
 Since all our changes have been committed, our working directory is clean. We're ready to move on.
 
-### [[Next: LAB - Capturing User Input|MR04 Lab Input]]
+### [[Next: LAB - Capturing User Input|MR04 Input Lab]]
