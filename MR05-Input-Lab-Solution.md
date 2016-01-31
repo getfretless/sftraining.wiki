@@ -1,4 +1,4 @@
-# LAB MR01 SOLUTION
+# SOLUTION: Capturing User Input
 ## Gathering the vital statistics of a single mutant.
 
 In this solution, we'll learn about the following:
@@ -14,9 +14,9 @@ In this solution, we'll learn about the following:
 This was our assignment:
 
 Prompt the user for the following pieces of data regarding a single mutant:
-* Real name (_e.g._ Dave)
-* Mutant name (_e.g._ Terrificman)
-* Power (_e.g._ stopping time)
+* Real name (_e.g._ Aurelia)
+* Mutant name (_e.g._ Razorsnake)
+* Power (_e.g._ Razor-sharp scales)
 
 Print something back to the screen to prove you got all of the information.
 
@@ -86,12 +86,12 @@ Let's run it!
 ./roster.rb
 Hello, mutant collector!
 Real name:
-Dave
-This mutant's real name is Dave
+Aurelia
+This mutant's real name is Aurelia
 .
 ```
 
-There are a few things I'm not thrilled with, but the biggest problem is that the period at the end is on its own line. That's because `gets` includes the line-break entered by the user it the resulting string. So `real_name` contains `"Dave\n"`.
+There are a few things I'm not thrilled with, but the biggest problem is that the period at the end is on its own line. That's because `gets` includes the line-break entered by the user it the resulting string. So `real_name` contains `"Aurelia\n"`.
 
 We could use [`String#strip`](http://ruby-doc.org/core-2.2.0/String.html#method-i-strip) to remove whitespace from the beginning and end of the string. There's also [`rstrip`](http://ruby-doc.org/core-2.2.0/String.html#method-i-rstrip), which removes whitespace only from the end.
 
@@ -115,14 +115,14 @@ Let's run it again.
 $ ./roster.rb
 Hello, mutant collector!
 Real name:
-Dave
-This mutant's real name is Dave.
+Aurelia
+This mutant's real name is Aurelia.
 ```
 
 That's much better, but there is one other thing bothering me: I think it would look nicer if the user entered the name on the same line as the prompt, like this:
 
 ```shell
-Real name: Dave
+Real name: Aurelia
 ```
 
 That's an easy enough fix. We can use [`print`](http://ruby-doc.org/core-2.2.2/IO.html#method-i-print) in place of [`puts`](http://ruby-doc.org/core-2.2.2/IO.html#method-i-puts). The former prints the string as-is, while the latter adds a newline to the end if one is not already there.
@@ -138,8 +138,8 @@ print 'Real name: '
 ```shell
 ./roster.rb
 Hello, mutant collector!
-Real name: Dave
-This mutant's real name is Dave.
+Real name: Aurelia
+This mutant's real name is Aurelia.
 ```
 
 Beautiful!
@@ -167,10 +167,10 @@ Seems to do the trick:
 ```shell
 $ ./roster.rb
 Hello, mutant collector!
-Real name: Dave
-Mutant name: Dorko
+Real name: Aurelia
+Mutant name: Razorsnake
 Power: Flight
-Dorko (also known as Dave) has an incredible power: Flight.
+Razorsnake (also known as Aurelia) has an incredible power: Razor-sharp scales.
 ```
 
 That's worth a commit! Before committing, review the changes you've made since the previous commit.

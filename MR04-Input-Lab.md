@@ -1,11 +1,11 @@
-# LAB MR01
+# LAB: Capturing User Input
 ## Gathering the vital statistics of a single mutant.
 
 Prompt the user for the following pieces of data regarding a single mutant:
-* Real name (_e.g._ Dave)
-* Mutant name (_e.g._ Terrificman)
-* Power (_e.g._ stopping time)
+* Real name (_e.g._ Aurelia)
+* Mutant name (_e.g._ Razorsnake)
+* Power (_e.g._ Razor-sharp scales)
 
 Print something back to the screen to prove you got all of the information.
 
-### [[Next: See the Solution|MR05 Lab Input Solution]]
+### [[Next: SOLUTION - Capturing User Input|MR05 Input Lab Solution]]
