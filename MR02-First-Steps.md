@@ -13,9 +13,7 @@ We'll learn about the following concepts or tools:
 
 Carl Sagan said, "If you wish to make an apple pie from scratch, you must first invent the universe."
 
-Similarly<sup>*</sup>, if you wish to make a command-line script that compiles unstoppable teams of extraordinary mutants, you must first know how to create a command-line script, period.
-
-<small><sup>*</sup>This is not very similar, but quoting profound thinkers makes us seem profound.</small>
+Similarly<sup id="a1">[1](#f1)</sup>, if you wish to make a command-line script that compiles unstoppable teams of extraordinary mutants, you must first know how to create a command-line script, period.
 
 ### Create a "hello world" script
 
@@ -103,5 +101,7 @@ Hello, mutant collector!
 > `.` can be used to refer to the current directory, much like `..` refers to the parent directory, and `~` refers to the current user's home directory.
 
 It's executable now, but it doesn't do much. Still, this might be a good time to put it under source code management.
+
+<small><a name="f1"><sup>1</sup></a>This is not very similar, but quoting profound thinkers makes us seem profound. [↩](#a1)</small>
 
 ### [[Next: Creating a Local Git Repository|MR03 Local Git Repo]]
