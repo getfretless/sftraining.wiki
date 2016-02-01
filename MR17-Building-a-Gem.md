@@ -85,3 +85,5 @@ Check `git status` again, and you'll find that Git ignores that file completely.
 With that under control, let's commit this initial version of our gem, even though it doesn't really do anything except build.
 
 Next, we'll look at the actual code in our gem.
+
+### [[Next: Mutant Gem|MR18 Mutant Gem]]
