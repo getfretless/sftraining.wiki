@@ -23,7 +23,12 @@ Initialized empty Git repository in /Users/dstrus/code/roster/.git/
 
 If you've ever wondered where Git keeps track of everything about a repository, that offers a clue. It's all in that `.git` directory. Since its name starts with `.`, it is treated as hidden in UNIX environments, so it's easy to overlook. There's already quite a bit in that directory.
 
-```
+Use `tree` to check out the file structure inside the `.git` directory.
+
+> To inspect directory structure from the terminal, use the `tree` command. It's not included by default in OS X. If you use Homebrew, you can quickly install it with `brew install tree`.
+
+```shell
+$ tree .git
 .git
 ├── HEAD
 ├── config

@@ -41,6 +41,8 @@ Now your project's structure should look like this:
 └── roster.rb
 ```
 
+> Remember, you can use the `tree` command to display a directory tree in the terminal. Use the command `tree .` to show the tree for the current directory.
+
 Go ahead and move the class definitions in their respective files. That should leave `roster.rb` looking like this:
 
 _roster.rb_
