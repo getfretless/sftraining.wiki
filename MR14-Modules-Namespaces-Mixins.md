@@ -250,4 +250,4 @@ require 'pry'
 
 Now we're back in business.
 
-### [[Next: Rubygems and Bundler|MR15 Rubygems Bundler]]
+### [[Next: RubyGems and Bundler|MR15 RubyGems Bundler]]
