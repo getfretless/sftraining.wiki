@@ -102,6 +102,6 @@ Hello, mutant collector!
 
 It's executable now, but it doesn't do much. Still, this might be a good time to put it under source code management.
 
-<small><a name="f1"><sup>1</sup></a>This is not very similar, but quoting profound thinkers makes us seem profound. [↩](#a1)</small>
+<small><a name="f1"><sup>1</sup></a>This is not very similar, but quoting profound thinkers makes us seem profound. [↩](#user-content-a1)</small>
 
 ### [[Next: Creating a Local Git Repository|MR03 Local Git Repo]]
