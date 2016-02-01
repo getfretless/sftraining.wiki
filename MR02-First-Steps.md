@@ -13,7 +13,7 @@ We'll learn about the following concepts or tools:
 
 Carl Sagan said, "If you wish to make an apple pie from scratch, you must first invent the universe."
 
-Similarly<sup name="a1">[1](#f1)</sup>, if you wish to make a command-line script that compiles unstoppable teams of extraordinary mutants, you must first know how to create a command-line script, period.
+Similarly<sup id="a1">[1](#f1)</sup>, if you wish to make a command-line script that compiles unstoppable teams of extraordinary mutants, you must first know how to create a command-line script, period.
 
 ### Create a "hello world" script
 
