@@ -181,3 +181,5 @@ end
 ```
 
 Beautiful!
+
+### [[Next: Modules - Namespaces and Mixins|MR14 Modules Namespaces Mixins]]
