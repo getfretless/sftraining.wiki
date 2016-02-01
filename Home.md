@@ -43,11 +43,6 @@ This curriculum is aimed at people with some programming experience and some exp
   * `Enumerable#each_with_index`
   * `Enumerable#map`
 
-### Tools
-* Pry
-  * Pry as a developer console
-  * Using Pry to inspect our projects at runtime
-
 ### Classes
 * Instance variables
 * Instance methods
@@ -89,6 +84,11 @@ This curriculum is aimed at people with some programming experience and some exp
   * `Gemfile`
   * `Gemfile.lock`
   * Using Bundler to scaffold gems
+
+### Tools
+* Pry
+  * Pry as a developer console
+  * Using Pry to inspect our projects at runtime
 
 ### Not yet documented
 * Unit testing with Minitest
