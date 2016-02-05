@@ -56,7 +56,7 @@ puts "#{mutant_name} (also known as #{real_name}) has an incredible power: #{pow
 
 Notice I added `binding.pry` after assigning `real_name`. Let's run it!
 
-> `binding.whaaa?` At any given point, Ruby will have a `binding` object that encapsulates the the current execution context—variables, methods, all that good stuff. It's an instance of the class [`Binding`](http://ruby-doc.org/core-2.2.0/Binding.html), and it can be passed around like any other object if the need arises. [Pry adds a `pry` method to every object](https://github.com/pry/pry/blob/master/lib/pry/core_extensions.rb#L22) to give the interactive console a context in which to run. Most of the time, we want the context in which our code in running at any given point, so it makes sense to start it with the current `binding`.
+> `binding.whaaa?` At any given point, Ruby will have a `binding` object that encapsulates the current execution context—variables, methods, all that good stuff. It's an instance of the class [`Binding`](http://ruby-doc.org/core-2.2.0/Binding.html), and it can be passed around like any other object if the need arises. [Pry adds a `pry` method to every object](https://github.com/pry/pry/blob/master/lib/pry/core_extensions.rb#L22) to give the interactive console a context in which to run. Most of the time, we want the context in which our code in running at any given point, so it makes sense to start it with the current `binding`.
 
 ```shell
 $ ./roster.rb
