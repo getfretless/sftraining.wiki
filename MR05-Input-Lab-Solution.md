@@ -169,7 +169,7 @@ $ ./roster.rb
 Hello, mutant collector!
 Real name: Aurelia
 Mutant name: Razorsnake
-Power: Flight
+Power: Razor-sharp scales
 Razorsnake (also known as Aurelia) has an incredible power: Razor-sharp scales.
 ```
 
